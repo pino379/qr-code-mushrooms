@@ -18,9 +18,9 @@ export const MUSHROOMS: Mushroom[] = [
   {
     number: 1,
     code: 'fly-agaric-r7k2',
-    name: 'Fly Agaric',
+    name: 'reuzen vliegenzam',
     latin: 'Amanita muscaria',
-    fact: 'The classic fairy-tale toadstool: scarlet cap, white warts. Beautiful, and poisonous.',
+    fact: 'De grootste van alle paddestoelen in Nederland. Helaas niet eetbaar.',
     cap: '#d7362b',
     spots: '#fff8ec',
     stem: '#f4ead6',
