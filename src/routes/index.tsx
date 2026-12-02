@@ -120,12 +120,8 @@ function Home() {
         )}
 
         <footer className="mt-14 flex flex-wrap items-center justify-center gap-3 text-sm">
-          <Link
-            to="/print"
-            className="inline-flex items-center gap-2 rounded-full border border-[#3a4c3e] px-4 py-2 text-[#d9cfb9] hover:bg-[#26372b]"
-          >
-            <Printer className="size-4" /> Print the QR codes
-          </Link>
+          
+          
           {ready && count > 0 && (
             <button
               type="button"
