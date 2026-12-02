@@ -134,7 +134,7 @@ export const MUSHROOMS: Mushroom[] = [
  * your text in the browser console with:
  *   btoa(String.fromCharCode(...new TextEncoder().encode('your text')))
  */
-const SECRET_MESSAGE_PLAIN: string | null = null
+const SECRET_MESSAGE_PLAIN = 'Het cadeau ligt op zolder in een doos met "top secret" erop' | null = null
 const SECRET_MESSAGE_ENCODED =
   'WW91IGZvdW5kIGV2ZXJ5IG11c2hyb29tIGluIHRoZSBmb3Jlc3QhIFRoZSB0cmVhc3VyZSBpcyBoaWRkZW4gdW5kZXIgdGhlIG9sZCBvYWsgdHJlZSBieSB0aGUgZ2F0ZS4='
 
