@@ -20,14 +20,14 @@ function Home() {
       <div className="mx-auto max-w-4xl px-5 py-12 md:py-16">
         <header className="text-center">
           <p className="text-sm uppercase tracking-[0.3em] text-[#b9c9a6]">
-            A forest scavenger hunt
+            Een spannende speurtoch
           </p>
           <h1 className="font-heading mt-3 text-5xl font-extrabold md:text-7xl">
-            Mushroom Hunt
+            Schimmel jacht
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-lg text-[#d9cfb9]">
-            Ten mushrooms are hiding out there, each one a QR code. Scan them
-            all with your phone and the forest will tell you its secret.
+            Tien paddestoelen zijn verstopt. Bij elke paddestoel hangt een qr-code. 
+            Scan ze allemaal en het bos vertelt je haar geheim.
           </p>
         </header>
 
@@ -40,11 +40,11 @@ function Home() {
             </span>
             <span className="text-sm text-[#b9c9a6]">
               {!ready
-                ? 'Checking your basket…'
+                ? 'Je mandje aan het checken…'
                 : complete
-                  ? 'Basket full!'
+                  ? 'Mandje vol!'
                   : count === 0
-                    ? 'Your basket is empty'
+                    ? 'Je mandje is leeg'
                     : `${total - count} still hiding`}
             </span>
           </div>
