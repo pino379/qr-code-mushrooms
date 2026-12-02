@@ -34,7 +34,7 @@ export const MUSHROOMS: Mushroom[] = [
     fact: 'Volgens oude volklegendes leven hier elfjes in.',
     cap: '#f0a630',
     spots: null,
-    stem: '#f6c565',
+    stem: '#ffffff',
     shape: 'wavy',
   },
   {
@@ -56,8 +56,8 @@ export const MUSHROOMS: Mushroom[] = [
     fact: 'Ziet er smakelijk uit maar is helaas giftig.',
     cap: '#b98a4e',
     spots: null,
-    stem: '#e9dcc0',
-    shape: 'cone',
+    stem: '#ffffff',
+    shape: 'wavy',
   },
   {
     number: 5,
@@ -76,7 +76,7 @@ export const MUSHROOMS: Mushroom[] = [
     name: 'Gevlekte inktviszwam',
     latin: 'Pleurotus ostreatus',
     fact: 'Pas op dat hij je niet opeet!',
-    cap: '#9aa3a8',
+    cap: '#ffffff',
     spots: null,
     stem: '#e6e3da',
     shape: 'flat',
@@ -134,7 +134,7 @@ export const MUSHROOMS: Mushroom[] = [
  * your text in the browser console with:
  *   btoa(String.fromCharCode(...new TextEncoder().encode('your text')))
  */
-const SECRET_MESSAGE_PLAIN = 'Het cadeau ligt op zolder in een doos met "top secret" erop' | null = null
+const SECRET_MESSAGE_PLAIN = 'Het cadeau ligt op zolder in een doos met top secret erop' | null = null
 const SECRET_MESSAGE_ENCODED =
   'WW91IGZvdW5kIGV2ZXJ5IG11c2hyb29tIGluIHRoZSBmb3Jlc3QhIFRoZSB0cmVhc3VyZSBpcyBoaWRkZW4gdW5kZXIgdGhlIG9sZCBvYWsgdHJlZSBieSB0aGUgZ2F0ZS4='
 
