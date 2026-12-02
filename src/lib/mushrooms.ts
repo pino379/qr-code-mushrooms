@@ -73,7 +73,7 @@ export const MUSHROOMS: Mushroom[] = [
   {
     number: 6,
     code: 'oyster-b9t3',
-    name: 'Gevlekte inktzwam',
+    name: 'Gevlekte inktviszwam',
     latin: 'Pleurotus ostreatus',
     fact: 'Pas op dat hij je niet opeet!',
     cap: '#9aa3a8',
