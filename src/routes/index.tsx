@@ -20,7 +20,7 @@ function Home() {
       <div className="mx-auto max-w-4xl px-5 py-12 md:py-16">
         <header className="text-center">
           <p className="text-sm uppercase tracking-[0.3em] text-[#b9c9a6]">
-            Een spannende speurtoch
+            Een spannende speurtocht
           </p>
           <h1 className="font-heading mt-3 text-5xl font-extrabold md:text-7xl">
             Schimmel jacht
@@ -101,7 +101,7 @@ function Home() {
                   className={'size-20 ' + (isFound ? 'animate-sway' : '')}
                 />
                 <h3 className="font-heading mt-2 text-sm font-semibold leading-tight">
-                  {isFound ? m.name : 'Still hiding'}
+                  {isFound ? m.name : 'Verstopt'}
                 </h3>
                 {isFound && (
                   <p className="mt-1 text-[11px] italic text-[#a9b99c]">
@@ -115,7 +115,7 @@ function Home() {
 
         {!complete && ready && (
           <p className="mt-8 text-center text-[#b9c9a6]">
-            Complete the collection to reveal the secret message.
+            Verzamel alle paddenstoelen om de geheime boodschap te onthullen.
           </p>
         )}
 
@@ -146,7 +146,7 @@ function Home() {
           )}
         </footer>
         <p className="mt-4 text-center text-xs text-[#7f927f]">
-          Progress is saved on this device only.
+          Voortgang wordt alleen op dit aparaat bewaard.
         </p>
       </div>
     </main>
